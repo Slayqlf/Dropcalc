@@ -1,0 +1,7 @@
+{
+  "name": "DropCalc",
+  "version": "1.0.0",
+  "description": "DropCalc — calculates the final probabilities. Commands: /dropcalc, /dc, /dcset",
+  "author": "Slayqlf",
+  "main": "dropcalc.js"
+}
